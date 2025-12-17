@@ -117,3 +117,12 @@ docker container exec -it app composer install \
 ```
 
 The system should be available on http://localhost:5173
+
+### 👤 Seeded Users
+
+| Name     | Email            | Password | USD Balance | BTC Balance | ETH Balance |
+|----------|------------------|----------|-------------|-------------|-------------|
+| Alice    | alice@test.com   | password | 10,000.00   | 1.25 BTC    | 10.50 ETH   |
+| Bob      | bob@test.com     | password | 5,000.00    | 0.75 BTC    | 4.20 ETH    |
+| Charlie  | charlie@test.com | password | 2,000.00    | 0.15 BTC    | 1.80 ETH    |
+
