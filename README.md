@@ -105,14 +105,14 @@ VITE_PUSHER_APP_CLUSTER=your_cluster
 
 Run the command to get up the system
 ```sh 
-$ docker-compose up
+docker-compose up
 ```
 
 Run the command to install the dependencies:
 ```sh
-$ docker container exec -it php-fpm composer install \
-    && docker container exec -it app php artisan key:generate
-    && docker container exec -it app php artisan migrate
+docker container exec -it app composer install \
+    && docker container exec -it app php artisan key:generate \
+    && docker container exec -it app php artisan migrate \
     && docker container exec -it app php artisan db:seed
 ```
 

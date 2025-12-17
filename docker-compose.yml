@@ -15,6 +15,7 @@ services:
   app:
     build:
       context: ./backend/.docker/php
+    container_name: app
     volumes:
       - ./backend:/var/www
     depends_on:
